@@ -1,6 +1,6 @@
 // Generado por radar_valor.py — NO editar a mano.
 window.RADAR_VALOR = {
-  "generado": "2026-12-12T14:03:52.705090+00:00",
+  "generado": "2026-12-13T05:49:43.102635+00:00",
   "total": 0,
   "jugadas": []
 };
